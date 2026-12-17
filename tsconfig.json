@@ -1,0 +1,23 @@
+{
+	"compilerOptions": {
+		"target": "ESNext",
+		"module": "Preserve",
+		"moduleDetection": "force",
+		"moduleResolution": "bundler",
+		"strict": true,
+		"noUncheckedIndexedAccess": true,
+		"noImplicitOverride": true,
+		"noFallthroughCasesInSwitch": true,
+		"verbatimModuleSyntax": true,
+		"skipLibCheck": true,
+		"erasableSyntaxOnly": true,
+		"composite": true,
+		"declaration": true,
+		"emitDeclarationOnly": true,
+		"outDir": "./node_modules/.cache/tsbuild/out",
+		"tsBuildInfoFile": "./node_modules/.cache/tsbuild/package.tsbuildinfo",
+		"lib": ["ESNext"],
+		"types": ["bun"]
+	},
+	"include": ["src", "scripts", "datasets", "tests"]
+}

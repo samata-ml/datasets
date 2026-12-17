@@ -1,0 +1,21 @@
+version = 1
+
+# The last matching annotation wins (REUSE 3.3), so the most specific ones come last.
+
+[[annotations]]
+path = "**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "samatā.ml contributors"
+SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = ["datasets/**/descriptor.ts", "datasets/**/datasheet.md", "dist/descriptors/**", "dist/catalogue.json"]
+precedence = "override"
+SPDX-FileCopyrightText = "samatā.ml contributors"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "dist/index.js"
+precedence = "override"
+SPDX-FileCopyrightText = "samatā.ml contributors"
+SPDX-License-Identifier = "Apache-2.0 AND CC-BY-4.0"
